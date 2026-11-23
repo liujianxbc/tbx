@@ -121,6 +121,24 @@ CCTV13,http://61.162.52.6:8088/newlive/live/hls/14/live.m3u8
 CCTV14,http://61.162.52.6:8088/newlive/live/hls/15/live.m3u8
 CCTV15,http://61.162.52.6:8088/newlive/live/hls/16/live.m3u8
 
+CCTV1,http://183.129.255.66:8480/hls/1/index.m3u8
+CCTV2,http://183.129.255.66:8480/hls/2/index.m3u8
+CCTV3,http://183.129.255.66:8480/hls/3/index.m3u8
+CCTV4,http://183.129.255.66:8480/hls/4/index.m3u8
+CCTV5,http://183.129.255.66:8480/hls/5/index.m3u8
+CCTV5+,http://183.129.255.66:8480/hls/6/index.m3u8
+CCTV6,http://183.129.255.66:8480/hls/7/index.m3u8
+CCTV7,http://183.129.255.66:8480/hls/8/index.m3u8
+CCTV8,http://183.129.255.66:8480/hls/9/index.m3u8
+CCTV9,http://183.129.255.66:8480/hls/10/index.m3u8
+CCTV10,http://183.129.255.66:8480/hls/11/index.m3u8
+CCTV11,http://183.129.255.66:8480/hls/12/index.m3u8
+CCTV12,http://183.129.255.66:8480/hls/13/index.m3u8
+CCTV13,http://183.129.255.66:8480/hls/14/index.m3u8
+CCTV14,http://183.129.255.66:8480/hls/15/index.m3u8
+CCTV15,http://183.129.255.66:8480/hls/16/index.m3u8
+CCTV16,http://183.129.255.66:8480/hls/17/index.m3u8
+CCTV17,http://183.129.255.66:8480/hls/18/index.m3u8
 
 
 🇨🇳卫视频道可用,#genre#
@@ -256,7 +274,34 @@ CETV1,http://61.162.52.6:8088/newlive/live/hls/64/live.m3u8
 浙江国际,http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 
-
+浙江少儿,http://183.129.255.66:8480/hls/23/index.m3u8
+浙江教科影视,http://183.129.255.66:8480/hls/24/index.m3u8
+浙江新闻,http://183.129.255.66:8480/hls/25/index.m3u8
+浙江经济生活,http://183.129.255.66:8480/hls/26/index.m3u8
+浙江卫视,http://183.129.255.66:8480/hls/27/index.m3u8
+安徽卫视,http://183.129.255.66:8480/hls/28/index.m3u8
+北京卫视,http://183.129.255.66:8480/hls/29/index.m3u8
+东方卫视,http://183.129.255.66:8480/hls/30/index.m3u8
+广东卫视,http://183.129.255.66:8480/hls/31/index.m3u8
+湖南卫视,http://183.129.255.66:8480/hls/32/index.m3u8
+江苏卫视,http://183.129.255.66:8480/hls/33/index.m3u8
+深圳卫视,http://183.129.255.66:8480/hls/34/index.m3u8
+山东卫视,http://183.129.255.66:8480/hls/35/index.m3u8
+四川卫视,http://183.129.255.66:8480/hls/36/index.m3u8
+重庆卫视,http://183.129.255.66:8480/hls/37/index.m3u8
+河南卫视,http://183.129.255.66:8480/hls/38/index.m3u8
+河北卫视,http://183.129.255.66:8480/hls/39/index.m3u8
+云南卫视,http://183.129.255.66:8480/hls/40/index.m3u8
+湖北卫视,http://183.129.255.66:8480/hls/41/index.m3u8
+天津卫视,http://183.129.255.66:8480/hls/42/index.m3u8
+陕西卫视,http://183.129.255.66:8480/hls/43/index.m3u8
+江西卫视,http://183.129.255.66:8480/hls/44/index.m3u8
+山西卫视,http://183.129.255.66:8480/hls/45/index.m3u8
+辽宁卫视,http://183.129.255.66:8480/hls/46/index.m3u8
+黑龙江卫视,http://183.129.255.66:8480/hls/47/index.m3u8
+内蒙古卫视,http://183.129.255.66:8480/hls/48/index.m3u8
+金鹰卡通,http://183.129.255.66:8480/hls/49/index.m3u8
+天津台重温经典,http://183.129.255.66:8480/hls/50/index.m3u8
 
 
 西藏卫视,http://php.jdshipin.com:8880/xztv.php?id=ws
@@ -1572,11 +1617,13 @@ by综合,http://play.kankanlive.com/live/1720408089419110.m3u8
 云南｜绥江综合,http://livebroadcast.ccwb.cn/live/w1615172384810938.m3u8?zyund
 云南｜福贡综合,http://livebroadcast.ccwb.cn/live/w1612505860303999.m3u8?zyund
 
-
 浙江｜海宁新闻综合,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
 浙江｜嘉兴新闻综合,http://61.162.52.6:8088/newlive/live/hls/65/live.m3u8
 
-
+浙江｜杭州综合,http://183.129.255.66:8480/hls/19/index.m3u8
+浙江｜杭州西湖明珠,http://183.129.255.66:8480/hls/20/index.m3u8
+浙江｜杭州生活,http://183.129.255.66:8480/hls/21/index.m3u8
+浙江｜杭州影视,http://183.129.255.66:8480/hls/22/index.m3u8
 浙江｜杭州生活,http://www.372583307.top:4022/udp/233.50.201.175:5140
 浙江｜杭州余杭平安,http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
 浙江｜杭州余杭未来,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
